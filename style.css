@@ -1,0 +1,72 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #3d3d3d;
+    margin-top: 50px;
+}
+
+.quote {
+    color: #7f8c8d; /* لون رمادي هادي ومريح */
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.box {
+    background-color: rgb(248, 245, 245);
+    padding: 40px;
+    width: 320px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* تنسيق نص الذكر */
+#dhikrText {
+    color: #c15d11;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* تنسيق شاشة الرقم */
+#number {
+    font-size: 60px;
+    color: #0a0a0a;
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* زر التسبيح (الدايرة الزرقاء) */
+#addBtn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    font-size: 24px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* أزرار التغيير والتصفير */
+#changeDhikrBtn, #resetBtn {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    margin: 5px;
+}
+
+#changeDhikrBtn {
+    background-color: #4e0d9e; /* لون برتقالي لزر تغيير الذكر */
+}
+
+#resetBtn {
+    background-color: #f90707; /* لون أحمر لزر التصفير */
+}
